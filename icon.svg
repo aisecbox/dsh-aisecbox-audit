@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="aisecbox-audit-shield" x1="18" y1="4" x2="18" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 3.5 29 7.8v9.4c0 6.1-4.4 10.6-11 13.5-6.6-2.9-11-7.4-11-13.5V7.8L18 3.5Z" fill="url(#aisecbox-audit-shield)"/>
+  <path d="M12.4 17.4l3.8 3.8 7.6-7.6" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
